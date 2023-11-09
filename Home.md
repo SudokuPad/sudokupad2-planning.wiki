@@ -1,5 +1,12 @@
 # SudokuPad 2.0 Planning
 
+## Elevator Pitch
+- Excellent Usability
+- Community Driven
+- Developer Friendly (APIs, plugins, documentation)
+- Respect for Solvers, Setters and Puzzles
+
+
 ## Mega Features
 - User accounts with puzzle sharing
 - Puzzle DB and publishing
