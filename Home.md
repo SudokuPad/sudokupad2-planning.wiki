@@ -22,6 +22,7 @@
 - Better integrated puzzle format import/export
 - Flexible and customizable layout
 - Multi-digit handling
+- Basic puzzle editing and QC for pre-publishing
 
 ## Extra Features
 - Multi-user remote puzzling
@@ -29,3 +30,4 @@
 
 ## Minor Features
 - On-screen keyboard for letters on mobile
+- Link management, redirects, A/B testing
