@@ -14,4 +14,4 @@
 - Component architecture (renderer, game engine, format handling, GUI, etc.)
 - Interactive tutorial & practice mode (also interactive puzzle documentation)
 - Hinting system: setter hints, community hints and generated hints
-- Social features and integration
+- [[Social Features And Integration]]
