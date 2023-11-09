@@ -1,0 +1,25 @@
+## Synopsis
+Cater for additional information attached to puzzles, such as:
+- Permissions for linking, display and usage:
+  - No public links (paywalled)
+  - Terms of use (i.e. no streaming, or permission required)
+  - Permission request form (?!)
+  - Censored screenshots (blurred screenshots)
+  - Puzzle sharing
+- Setter support links:
+  - Patreon
+  - PayPall
+  - Etsy
+  - Substack
+- Puzzle social links:
+  - Discord
+  - LMD
+  - Reddit
+- Access to solver features
+  - Conflict checking
+  - Accessibility features
+  - Screenshots
+  - Replay export
+  - Cloud save
+  - Multi-player features
+  - StreamTool
