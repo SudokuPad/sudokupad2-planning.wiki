@@ -1,0 +1,2 @@
+## Synopsis
+Per-puzzle Discord links to channel or thread for chat about puzzle. Possible bot scanning of chat to extract marked reviews or feedback. Automatic posting of solve times. Potential in-app feedback/ratings that are also posted back to chat thread. Chat should function and exist independent on app, but app can simplify and automate and structure interaction.
