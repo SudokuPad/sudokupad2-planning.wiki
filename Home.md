@@ -9,16 +9,23 @@
 
 ## Mega Features
 - User accounts with puzzle sharing
+- [[Social Features And Integration]]
 - Puzzle DB and publishing
 - Setter accounts and features
-- Customization for key bindings, colors, etc
-- Better integrated puzzle format import/export
-- Puzzle Editor (?!)
-- Multi-user remote puzzling
-- Multi-digit handling
-- On-screen keyboard for letters on mobile
-- Flexible and customizable layout
+- [[Enhanced Puzzle Metadata]]
 - Component architecture (renderer, game engine, format handling, GUI, etc.)
 - Interactive tutorial & practice mode (also interactive puzzle documentation)
 - Hinting system: setter hints, community hints and generated hints
-- [[Social Features And Integration]]
+
+## Core Features
+- Customization for key bindings, colors, etc
+- Better integrated puzzle format import/export
+- Flexible and customizable layout
+- Multi-digit handling
+
+## Extra Features
+- Multi-user remote puzzling
+- Puzzle Editor (?!)
+
+## Minor Features
+- On-screen keyboard for letters on mobile
